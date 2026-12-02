@@ -1,6 +1,6 @@
 # Inwentaryzator – próba instalacji jako aplikacja (PWA)
 
-Kopia `..\inwentaryzator.html` (wersja 20261118_h15m19) z dodatkami PWA. Oryginał i `..\GitHub_Pages\` bez zmian.
+Kopia `..\inwentaryzator.html` (wersja 20261202_h11m49) z dodatkami PWA. Oryginał i `..\GitHub_Pages\` bez zmian.
 
 Zmiany względem oryginału (`index.html`):
 - w `<head>`: link do `manifest.webmanifest` i ikon,
